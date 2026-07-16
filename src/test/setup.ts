@@ -1,1 +1,1 @@
-import "@testing-library/jest-dom";
+// Shared Vitest setup intentionally stays dependency-free.

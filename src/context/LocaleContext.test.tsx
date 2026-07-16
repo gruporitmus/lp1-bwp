@@ -12,7 +12,7 @@ describe("LocaleProvider", () => {
   it("uses browser Portuguese on a first visit", () => {
     vi.spyOn(window.navigator, "language", "get").mockReturnValue("pt-BR");
     render(<LocaleProvider><Probe /></LocaleProvider>);
-    expect(screen.getByTestId("locale")).toHaveTextContent("pt-BR");
+    expect(screen.getByTestId("locale").textContent).toBe("pt-BR");
   });
   it("persists an explicit language change and updates the document language", () => {
     render(<LocaleProvider><Probe /></LocaleProvider>);

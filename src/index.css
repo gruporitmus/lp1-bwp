@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-surface font-body text-ink antialiased; overflow-x: hidden; }
+::selection { background: #FF6501; color: #1A1A1C; }
+* { scrollbar-width: thin; scrollbar-color: #FF6501 transparent; }
+*::-webkit-scrollbar { width: 9px; }
+*::-webkit-scrollbar-thumb { background: #FF6501; border-radius: 99px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *,*::before,*::after { animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; } }
