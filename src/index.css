@@ -2,10 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/inter-latin-400.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 500; font-display: swap; src: url("/fonts/poppins-latin-500.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/poppins-latin-600.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 700; font-display: swap; src: url("/fonts/poppins-latin-700.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 800; font-display: swap; src: url("/fonts/poppins-latin-800.woff2") format("woff2"); }
+
 html { scroll-behavior: smooth; }
 body { @apply bg-surface font-body text-ink antialiased; overflow-x: hidden; }
 ::selection { background: #FF6501; color: #1A1A1C; }
 * { scrollbar-width: thin; scrollbar-color: #FF6501 transparent; }
 *::-webkit-scrollbar { width: 9px; }
 *::-webkit-scrollbar-thumb { background: #FF6501; border-radius: 99px; }
+main > section#top h1 { line-height: 1.08; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *,*::before,*::after { animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; } }
